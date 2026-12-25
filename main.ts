@@ -32,7 +32,10 @@ type Order = {
 const LOOKBACK = 24;
 const PICKS = 4;
 const FALLBACK_PICKS = 2;
-const WEIGHT_CAP = 0.25;
+// Target a shade under the 25% harness cap: fills land at the next bar's
+// open, and a name that gaps up into its fill would otherwise breach the
+// cap at fill time and have the whole order rejected.
+const WEIGHT_CAP = 0.24;
 const MIN_TRADE_USD = 25;
 const SLIPPAGE_BPS = 500;
 
